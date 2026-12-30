@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimproof-live-checker"
+version = "1.0.0"
+description = "Magic-byte WebM/MP4 validator, supplemental EXIF/C2PA/ELA photo inspector & MV3 Chrome Side Panel source for ClaimProof Live."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+forensics = ["Pillow>=10.0"]
+
+[project.scripts]
+claimproof-check = "claimproof_checker.cli:main"
+
+[project.urls]
+Homepage = "https://liebreichsoftware.com/tools/claimproof-live/"
+Repository = "https://github.com/Liebreich-Software/claimproof-live-checker"

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "ClaimProof Live — Return Fraud Shield",
+  "version": "1.0.0",
+  "description": "Issue 1-click 5s live-camera nonce verification links beside Etsy, eBay, Airbnb, WooCommerce, Gorgias, Zendesk & Gmail. Zero broad host access.",
+  "permissions": [
+    "sidePanel",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "Open ClaimProof Live Side Panel",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

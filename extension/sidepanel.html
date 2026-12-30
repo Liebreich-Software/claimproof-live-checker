@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimProof Live Side Panel</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <main class="sp-shell">
+    <header class="sp-head">
+      <div class="sp-mark" aria-hidden="true">CP</div>
+      <div>
+        <h1>ClaimProof Live</h1>
+        <p>5s Live-Camera Verification</p>
+      </div>
+    </header>
+
+    <form id="sp-form" class="sp-form">
+      <label>Order / Booking ID
+        <input id="sp-order" type="text" required placeholder="#ETSY-12345">
+      </label>
+      <label>Platform
+        <select id="sp-platform">
+          <option value="etsy">Etsy</option>
+          <option value="ebay">eBay</option>
+          <option value="airbnb">Airbnb</option>
+          <option value="woocommerce">WooCommerce</option>
+          <option value="shopify">Shopify</option>
+          <option value="gmail">Gmail / Helpdesk</option>
+        </select>
+      </label>
+      <button class="sp-btn-primary" type="submit">Generate Live Nonce &amp; Reply</button>
+    </form>
+
+    <section id="sp-out" class="sp-out hidden">
+      <div class="sp-nonce-line">
+        <span>Code:</span>
+        <strong id="sp-nonce">---</strong>
+      </div>
+      <textarea id="sp-reply" rows="5" readonly></textarea>
+      <div class="sp-actions">
+        <button id="sp-copy-en" class="sp-btn-sec" type="button">Copy EN</button>
+        <button id="sp-copy-de" class="sp-btn-sec" type="button">Copy DE</button>
+      </div>
+    </section>
+
+    <p class="sp-foot">Zero <code>&lt;all_urls&gt;</code> permissions &middot; Camera-only link stops AI-edited refund photos without false accusations.</p>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
